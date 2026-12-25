@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1",
+  "name": "Aspose.PUB for .NET Examples Agent",
+  "description": "Provides 123 build-validated, standalone C# code examples for reading and converting Microsoft Publisher (.pub) files using Aspose.PUB for .NET. Across 3 categories.",
+  "capabilities": [
+    "Generate C# examples for reading/parsing Publisher .pub files (Aspose.Pub.PubFactory.CreateParser)",
+    "Generate C# examples for converting Publisher .pub files to PDF (Aspose.Pub.PubFactory.CreatePdfConverter)",
+    "Generate C# examples for applying an Aspose.Pub.License"
+  ],
+  "input_formats": [
+    "natural language task description"
+  ],
+  "output_formats": [
+    "C# source file (.cs)",
+    "standalone .NET 10.0 console application"
+  ],
+  "agent_instructions": "./agents.md",
+  "example_index": "./index.json",
+  "categories": [
+    {
+      "slug": "conversion",
+      "display_name": "Conversion",
+      "example_count": 75
+    },
+    {
+      "slug": "merging",
+      "display_name": "Merging",
+      "example_count": 11
+    },
+    {
+      "slug": "metadata",
+      "display_name": "Metadata",
+      "example_count": 37
+    }
+  ],
+  "total_examples": 123,
+  "package_version": "26.12.0",
+  "documentation_url": "https://docs.aspose.com/pub/net/",
+  "api_reference": "https://reference.aspose.com/pub/net/",
+  "nuget": "https://www.nuget.org/packages/Aspose.PUB/"
+}
