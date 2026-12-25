@@ -1,0 +1,25 @@
+# Aspose.PUB for .NET Examples
+
+> Build-validated, standalone C# console examples for Aspose.PUB for .NET 26.12.0.
+
+- Examples: 123
+- Categories: 3
+- Coding-agent instructions: ./AGENTS.md
+- Structured index: ./index.json
+- Product documentation: https://docs.aspose.com/pub/net/
+- API reference: https://reference.aspose.com/pub/net/
+
+## Categories
+
+- [conversion](./conversion/): 75 standalone examples; instructions in [AGENTS.md](./conversion/AGENTS.md)
+- [merging](./merging/): 11 standalone examples; instructions in [AGENTS.md](./merging/AGENTS.md)
+- [metadata](./metadata/): 37 standalone examples; instructions in [AGENTS.md](./metadata/AGENTS.md)
+
+## Related Agentic .NET Repositories
+
+- Aspose.BarCode: https://github.com/aspose-barcode/agentic-net-examples
+- Aspose.Words: https://github.com/aspose-words/agentic-net-examples
+- Aspose.Slides: https://github.com/aspose-slides/agentic-net-examples
+- Aspose.PDF: https://github.com/aspose-pdf/agentic-net-examples
+- Aspose.HTML: https://github.com/aspose-html/agentic-net-examples
+- Aspose.Cells: https://github.com/aspose-cells/agentic-net-examples
