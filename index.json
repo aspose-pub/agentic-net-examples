@@ -3,9 +3,9 @@
   "platform": "net",
   "framework": "net10.0",
   "package_version": "26.12.0",
-  "total_examples": 123,
+  "total_examples": 122,
   "total_categories": 3,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "categories": [
     {
       "name": "conversion",
@@ -106,12 +106,11 @@
     {
       "name": "merging",
       "display_name": "Merging",
-      "file_count": 11,
+      "file_count": 10,
       "all_files": [
         "merge-2-local-publisher-documents-into-one-pdf-result-in-specified-input-order-build-input-and-output-paths-with-pathcom.cs",
         "merge-2-local-publisher-documents-into-one-pdf-result-in-specified-input-order-read-inputs-from-different-directories-us.cs",
         "merge-2-local-publisher-documents-into-one-pdf-result-in-specified-input-order-use-packagefileitem-references-with-absol.cs",
-        "merge-2-local-publisher-documents-into-one-pdf-result-in-specified-input-order-use-packagefileitem.cs",
         "merge-3-local-publisher-documents-into-one-pdf-result-in-specified-input-order-use-packagefileitem-references-with-absol.cs",
         "merge-3-local-publisher-documents-into-one-xps-result-in-specified-input-order-order-subfolder-inputs-by-their-relative.cs",
         "merge-4-local-publisher-documents-into-one-docx-result-in-specified-input-order-use-packagefileitem-references-with-abso.cs",
